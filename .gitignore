@@ -1,2 +1,4 @@
 .venv/
 .env
+datasets/aqi_india_knn_imputed.csv
+datasets/aqi_india_knn_imputed.csv
